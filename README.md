@@ -1,8 +1,8 @@
 # Hi, I'm Tyler 👋
 
-**IT leader in Energy → building toward generalist developer / solution architect roles in regulated industries.**
+**AI leader in Energy**
 
-I've spent my career as an IT Consultant in regulated industries. Now I'm learning hands-on, agentic software development.
+I've spent a decade as an IT Consultant within the Microsoft stack. Now I'm applying my Energy industry background to deliver practical use cases with AI.
 
 ---
 
@@ -30,13 +30,13 @@ I've spent my career as an IT Consultant in regulated industries. Now I'm learni
 
 ## 🧰 Tech I use
 
-`Copilot` · `Python` · `Azure` · `GitHub` · `GitHub Copilot` · `pytest` · `Playwright` · `Claude Code`
+`Copilot` · `Python` · `Azure` · `GitHub` · `GitHub Copilot` · `Claude Code`
 
 ## 📫 Let's connect
 
 - **LinkedIn:** [linkedin.com/in/tsauter](https://linkedin.com/in/tsauter)
 
-<sub>Last updated: November 2026</sub>
+<sub>Last updated: December 2026</sub>
 <!--
 **tysauter72/tysauter72** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
